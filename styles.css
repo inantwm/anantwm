@@ -1,0 +1,249 @@
+/* FONT DAN RESET DASAR (NOTION-LIKE) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f7f7f7; /* Latar belakang sangat terang */
+    color: #37352f; /* Warna teks gelap khas Notion */
+}
+
+
+
+
+/* CONTAINER UTAMA DAN PUSAT HALAMAN */
+.page-container {
+    display: flex;
+    justify-content: center; /* Memposisikan konten di tengah horizontal */
+    padding: 60px 20px;
+}
+
+.main-content {
+    width: 100%;
+    max-width: 900px; /* Batasan lebar dokumen seperti Notion */
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px; /* Sudut sedikit melengkung */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1); /* Shadow tipis */
+}
+
+/* HEADER */
+.header-notion {
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Membuat gambar profil bulat */
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 4px solid #3498db; /* Border warna aksen */
+    position: left;
+}
+/* KONFIGURASI FLEXBOX UNTUK HEADER (FOTO DI SAMPING TEKS) */
+.profile-header-flex {
+    display: flex; /* Mengaktifkan Flexbox */
+    align-items: center; /* Meratakan item secara vertikal di tengah */
+    gap: 20px; /* Jarak antara foto dan teks */
+    margin-bottom: 20px; /* Jarak dari header ke konten di bawahnya */
+}
+
+.header-text-container h1 {
+    font-size: 2.5em; /* Sesuaikan ukuran font nama */
+    margin-bottom: 0; /* Hapus margin bawah default */
+}
+
+.header-text-container .subtitle {
+    margin-top: 5px;
+    font-size: 1em;
+}
+
+.header-notion h1 {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 1.1em;
+    color: #999;
+}
+
+/* TATA LETAK 2 KOLOM MENGGUNAKAN GRID */
+.two-column-grid {
+    display: grid;
+    /* Kolom Kiri 1/4, Kolom Kanan 3/4 */
+    grid-template-columns: 1fr 3fr; 
+    gap: 40px;
+}
+
+/* KOLOM KIRI (SIDEBAR) */
+.left-sidebar {
+    padding-top: 10px;
+}
+
+.info-block {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 1em;
+    color: #6a6a6a; /* Warna judul lebih lembut */
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+.link-sidebar {
+    margin-bottom: auto;
+    color: #000000;
+    text-decoration: none;
+}
+
+.tag-list {
+    list-style: none;
+    font-size: 0.9em;
+}
+
+.tag-list li {
+    margin-bottom: 5px;
+}
+
+/* KOLOM KANAN (KONTEN) */
+.right-content {
+    padding-top: 10px;
+}
+
+.content-section {
+    margin-bottom: 40px;
+}
+
+.content-section h2 {
+    font-size: 1.8em;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* KARTU PROYEK (CLEAN STYLE) */
+.project-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9; /* Latar belakang proyek sedikit berbeda */
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.card-title {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #3498db; /* Warna aksen */
+}
+
+.card-desc {
+    margin-bottom: 10px;
+}
+
+.card-link {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* KARTU pengalaman (CLEAN STYLE) */
+.pengalaman-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9; /* Latar belakang proyek sedikit berbeda */
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.pengalaman-title {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #000000; /* Warna aksen */
+}
+
+.pengalaman-date {
+    font-size: small;
+    font-family: 'Times New Roman';
+    margin-left: auto;
+    color: #929292;
+}
+
+.pengalaman-desc {
+    margin-bottom: 10px;
+}
+
+.card-link {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* KARTU pendidikan (CLEAN STYLE) */
+.pendidikan-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9; /* Latar belakang proyek sedikit berbeda */
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+}
+
+.pendidikan-title {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #000000; /* Warna aksen */
+}
+
+.pendidikan-date {
+    font-size: small;
+    font-family: 'Times New Roman';
+    margin-left: auto;
+    color: #929292;
+}
+
+.pendidikan-desc {
+    margin-bottom: 10px;
+}
+
+.card-link {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* MEDIA QUERIES (RESPONSIVE) */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+    }
+    
+    .two-column-grid {
+        /* Mengubah tata letak menjadi tumpukan (1 kolom) */
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .left-sidebar {
+        border-bottom: 1px solid #eeeeee;
+        padding-bottom: 20px;
+        margin-bottom: 10px;
+    }
+    @media (max-width: 768px) {
+    /* Ketika layar kecil, tumpuk foto dan teks di tengah */
+    .profile-header-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
+}
